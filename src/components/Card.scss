@@ -1,0 +1,20 @@
+$border-color: #CBC6DE;
+.cartDesc {
+  margin-bottom: 4px;
+}
+.card {
+  border: 1px solid $border-color;
+  border-radius: 4px;
+  padding: 1.5rem 2rem;
+  min-height: 120px;
+  p {
+    font-size: 12px;
+    line-height: 15px;
+  }
+  h4 {
+    font-size: 14px;
+  }
+}
+.card.block {
+  align-content: center;
+}
